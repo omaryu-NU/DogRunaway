@@ -44,13 +44,13 @@
 
 ---
 
-#タイトル画面
+# タイトル画面
 
 <img width="1046" height="589" alt="スクリーンショット 2026-06-14 213120" src="https://github.com/user-attachments/assets/19cdd3c4-87f5-456c-971e-052f5c7468d7" />
 
 ---
 
-#ゲームプレイ
+# ゲームプレイ
 
 <img width="1047" height="588" alt="スクリーンショット 2026-06-14 213142" src="https://github.com/user-attachments/assets/93fbdd54-bc80-4103-83b1-0e1cd7d45cfb" />
 
@@ -66,7 +66,7 @@
 
 ---
 
-#ゲームクリア
+# ゲームクリア
 
 制限時間まで敵の侵攻を防ぐことができたらゲームクリアになります。
 
